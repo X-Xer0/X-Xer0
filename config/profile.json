@@ -1,0 +1,35 @@
+{
+  "_notes": [
+    "Edit this file — the generator (scripts/profile_gen.py) reads everything from here. No code changes needed for personalization.",
+    "anilist_username: 'xer0' is a public AniList account found by name search (124 anime tracked, last activity ~2021, no manga). If that is not your active tracker, change it (or start tracking current series on AniList / link Mihon -> AniList) and the next generator run picks the data up automatically.",
+    "minecraft_username: 'Xer0' resolved via PlayerDB. The generator stores the UUID and fetches a full-body render each run; change the name if wrong.",
+    "shell: shown in the identity/waybar lines. Change to fish/bash/etc. as appropriate."
+  ],
+  "github_login": "X-Xer0",
+  "display_name": "Xer0",
+  "anilist_username": "xer0",
+  "minecraft_username": "Xer0",
+  "minecraft_uuid": "69572e97-83d2-48ab-9ea8-53c3a5e0ff",
+  "shell": "zsh",
+  "os_line": "arch linux · hyprland",
+  "editor_line": "neovim",
+  "loadout": [
+    {"name": "Python", "sub": "backend · ml", "initials": "Py", "color": "#f9e2af"},
+    {"name": "Rust", "sub": "systems", "initials": "Rs", "color": "#fab387"},
+    {"name": "C++", "sub": "competitive", "initials": "C+", "color": "#89b4fa"},
+    {"name": "TypeScript", "sub": "frontends", "initials": "TS", "color": "#cba6f7"},
+    {"name": "JavaScript", "sub": "ui logic", "initials": "JS", "color": "#a6e3a1"},
+    {"name": "Lua", "sub": "neovim config", "initials": "Lua", "color": "#f38ba8"},
+    {"name": "Shell", "sub": "automation", "initials": "Sh", "color": "#74c7ec"},
+    {"name": "HTML", "sub": "markup", "initials": "HT", "color": "#94e2d5"},
+    {"name": "CSS", "sub": "styling", "initials": "CS", "color": "#eba0ac"}
+  ],
+  "games": [
+    {"slug": "sudoku", "title": "Daily Sudoku", "desc": "Seeded daily puzzle. Same board for everyone, race the clock.", "mode": "daily seed", "kind": "sudoku"},
+    {"slug": "typing", "title": "Typing Sprint", "desc": "Monkeytype-style runs: WPM, accuracy, streak tracking in-browser.", "mode": "endless", "kind": "typing"},
+    {"slug": "minesweeper", "title": "Minesweeper", "desc": "Classic grid, three difficulties, daily-seed board races.", "mode": "daily seed", "kind": "minesweeper"},
+    {"slug": "2048", "title": "2048", "desc": "Slide, merge, chase the 2048 tile. Keyboard and touch.", "mode": "endless", "kind": "2048"},
+    {"slug": "reaction", "title": "Reaction Rush", "desc": "Reaction-time + aim drill. A 60-second warm-up, ranked locally.", "mode": "endless", "kind": "reaction"},
+    {"slug": "memory", "title": "Memory Matrix", "desc": "Chimp-test sequence memory: how many tiles can you hold?", "mode": "endless", "kind": "memory"}
+  ]
+}
