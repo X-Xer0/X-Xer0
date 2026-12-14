@@ -351,8 +351,8 @@ def hero_card(t, theme_name, cfg, anilist, mc, gen_time):
         p.append(rect(64, 164, 104, 84, t["arch"], rx=4))
         p.append(txt(116, 282, "avatar tbd", 11, t["sub"], anchor="middle"))
     if mc and mc.get("avatar_uri"):
-        p.append(txt(116, 304, f"MINECRAFT · {mc.get('username') or mc.get('uuid') or ''}",
-                     10, t["sub"], anchor="middle"))
+        p.append(txt(116, 304, f"{mc.get('username') or mc.get('uuid') or ''}",
+                     11, t["sub"], anchor="middle"))
     # pixel ASCII wordmark
     word, ww = pixel_word(244, 84, "XER0", 12, t["mauve"])
     p.append(word)
@@ -459,8 +459,7 @@ def currently_card(t, theme_name, anilist, part):
 
 def loadout_card(t, theme_name, cfg):
     W, H = 1000, 224
-    p = [txt(24, 36, "$ loadout", 17, t["green"], weight="bold"),
-         txt(W - 24, 36, "equipment, not claims", 12, t["sub"], anchor="end")]
+    p = [txt(24, 36, "$ loadout", 17, t["green"], weight="bold")]
     items = cfg["loadout"]
     tw, th, gap = 304, 44, 12
     for i, it in enumerate(items):
@@ -532,7 +531,7 @@ def speedrun_card(t, theme_name, gh):
     ground = 118
     x0, x1 = 30, W - 30
     p = [txt(24, 34, "$ year_speedrun", 17, t["green"], weight="bold"),
-         txt(W - 24, 34, "your calendar year, replayed as a dash", 12, t["sub"], anchor="end"),
+         txt(W - 24, 34, "calendar year replayed as a dash", 12, t["sub"], anchor="end"),
          rect(x0, ground, x1 - x0, 2, t["line"])]
     pts = []
     for i, wk in enumerate(weeks):
@@ -569,7 +568,7 @@ def speedrun_card(t, theme_name, gh):
 
 
 def game_tile(t, theme_name, game):
-    W, H = 320, 190
+    W, H = 320, 208
     p = [rect(0, 0, W, H, t["panel"], rx=10, extra=f'stroke="{t["line"]}"')]
     kind = game["kind"]
     if kind == "sudoku":
@@ -656,6 +655,9 @@ def main():
         anilist = with_last_good("anilist", lambda: fetch_anilist(cfg))
     except Exception as e:
         print(f"[warn] anilist unavailable and no cache: {e}", file=sys.stderr)
+        anilist = empty_anilist(cfg)
+    if anilist.get("username", "").lower() != cfg["anilist_username"].lower():
+        print("[warn] anilist cache is for a different username; discarding", file=sys.stderr)
         anilist = empty_anilist(cfg)
     try:
         gh = with_last_good("github", lambda: fetch_github(cfg))

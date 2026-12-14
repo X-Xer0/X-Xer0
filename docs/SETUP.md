@@ -17,7 +17,7 @@ Edit `config/profile.json`:
 
 | Key | What to set |
 |---|---|
-| `anilist_username` | Your **public** AniList username. Default is `xer0` (found by name search: 124 anime tracked, dormant since ~2021, 0 manga). If that isn't your active tracker, change it — or link Mihon → AniList in the Mihon app, or import your list on AniList (Mal/MyAnimeList import exists in AniList settings). Entries marked *Currently watching/reading* appear in the card; if anime has no current entries it falls back to most-recent *Paused* with a PAUSED tag, and manga shows an empty state. |
+| `anilist_username` | Your **public** AniList username (default `Xxer0` — anilist.co/user/Xxer0). Lists must be public: profile not set to Private and entries not marked private. Entries marked *Currently watching/reading* appear in the card; if anime has no current entries it falls back to most-recent *Paused* with a PAUSED tag, and manga shows an empty state until tracked. Tip: link Mihon → AniList tracking in the Mihon app so chapters sync automatically, or import a MyAnimeList list in AniList settings. The generator caches per-username and discards stale cache if the username changes. |
 | `minecraft_username` | Minecraft (Java) name for the avatar render. Default `Xer0` (resolved UUID stored alongside). The render is fetched from mc-heads each run and embedded in the hero SVG. |
 | `shell` | Shown in the identity lines (default `zsh`). |
 | `os_line`, `editor_line` | Identity lines under the wordmark. |

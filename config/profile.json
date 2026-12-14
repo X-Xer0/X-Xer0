@@ -1,13 +1,13 @@
 {
   "_notes": [
     "Edit this file — the generator (scripts/profile_gen.py) reads everything from here. No code changes needed for personalization.",
-    "anilist_username: 'xer0' is a public AniList account found by name search (124 anime tracked, last activity ~2021, no manga). If that is not your active tracker, change it (or start tracking current series on AniList / link Mihon -> AniList) and the next generator run picks the data up automatically.",
+    "anilist_username: 'Xxer0' (anilist.co/user/Xxer0). Lists must be public (AniList profile not set to Private, entries not marked private). CURRENT watching/reading entries appear on the card; if anime has no current entries it falls back to most-recent Paused with a PAUSED tag. Manga entries appear under Reading. If you read in Mihon, link Mihon -> AniList tracking once and chapters sync automatically.",
     "minecraft_username: 'Xer0' resolved via PlayerDB. The generator stores the UUID and fetches a full-body render each run; change the name if wrong.",
     "shell: shown in the identity/waybar lines. Change to fish/bash/etc. as appropriate."
   ],
   "github_login": "X-Xer0",
   "display_name": "Xer0",
-  "anilist_username": "xer0",
+  "anilist_username": "Xxer0",
   "minecraft_username": "Xer0",
   "minecraft_uuid": "69572e97-83d2-48ab-9ea8-53c3a5e0ff",
   "shell": "zsh",
